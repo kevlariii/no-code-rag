@@ -2,7 +2,7 @@
 
 A production-quality Retrieval-Augmented Generation (RAG) application that lets you chat with your documents using Hugging Face models. Upload PDFs, text files, and more — then ask questions and get AI-powered answers with source citations.
 
-![App Screenshot](./screenshots/app-overview.png)
+![App Screenshot](./screenshots/UI.png)
 
 ## ✨ Features
 
